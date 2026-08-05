@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sofia Carlini &mdash; Portf&oacute;lio Acad&ecirc;mico</title>
+<meta name="description" content="Portfolio academico de Sofia Carlini - Direito PUCPR. Projetos em ligas e grupos de estudo de Direito Empresarial.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sofia Carlini &mdash; Portf&oacute;lio Acad&ecirc;mico">
+<meta property="og:description" content="Direito PUCPR. Projetos em Direito Empresarial: M&amp;A, insolvencia e reestruturacao de empresas.">
+<meta name="color-scheme" content="light dark">
+</head>
+<body>
+<style>
+  :root {
+    --bg: #e8e3d5;
+    --surface: #fbf9f3;
+    --surface-2: #f1ecdd;
+    --ink: #1e2420;
+    --ink-muted: #5b5a4e;
+    --accent: #7a2a2a;
+    --accent-ink: #fbf9f3;
+    --brass: #8c6a2a;
+    --brass-bg: #e9dcb8;
+    --line: rgba(30, 36, 32, 0.15);
+    --line-strong: rgba(30, 36, 32, 0.28);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171b;
+      --surface: #1b1f24;
+      --surface-2: #20252b;
+      --ink: #e9e4d5;
+      --ink-muted: #a9a492;
+      --accent: #d98277;
+      --accent-ink: #14171b;
+      --brass: #d9b56a;
+      --brass-bg: #3a3220;
+      --line: rgba(233, 228, 213, 0.14);
+      --line-strong: rgba(233, 228, 213, 0.26);
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171b;
+    --surface: #1b1f24;
+    --surface-2: #20252b;
+    --ink: #e9e4d5;
+    --ink-muted: #a9a492;
+    --accent: #d98277;
+    --accent-ink: #14171b;
+    --brass: #d9b56a;
+    --brass-bg: #3a3220;
+    --line: rgba(233, 228, 213, 0.14);
+    --line-strong: rgba(233, 228, 213, 0.26);
+  }
+  :root[data-theme="light"] {
+    --bg: #e8e3d5;
+    --surface: #fbf9f3;
+    --surface-2: #f1ecdd;
+    --ink: #1e2420;
+    --ink-muted: #5b5a4e;
+    --accent: #7a2a2a;
+    --accent-ink: #fbf9f3;
+    --brass: #8c6a2a;
+    --brass-bg: #e9dcb8;
+    --line: rgba(30, 36, 32, 0.15);
+    --line-strong: rgba(30, 36, 32, 0.28);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background:
+      radial-gradient(ellipse at top, color-mix(in srgb, var(--surface-2) 55%, transparent), transparent 60%),
+      var(--bg);
+    color: var(--ink);
+    font-family: ui-sans-serif, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-display {
+    font-family: "Iowan Old Style", "Sitka Text", Georgia, "Times New Roman", serif;
+  }
+
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+  }
+
+  /* ---------- Hero / Capa ---------- */
+  .hero {
+    padding: 72px 0 48px;
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 56px;
+    animation: rise 0.7s ease both;
+  }
+  .seal {
+    width: 132px;
+    height: 132px;
+    margin: 0 auto 28px;
+    color: var(--accent);
+  }
+  .seal text {
+    font-family: "Iowan Old Style", "Sitka Text", Georgia, serif;
+    fill: var(--accent);
+  }
+  .eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-size: clamp(34px, 6vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  .hero .role {
+    font-size: 16px;
+    color: var(--ink-muted);
+    margin: 0;
+  }
+  .hero .role strong { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Sections ---------- */
+  section { margin-bottom: 64px; animation: rise 0.7s ease both; }
+  section h2 {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--brass);
+    margin: 0 0 20px;
+  }
+
+  .about {
+    text-align: center;
+  }
+  .about p {
+    font-size: 17px;
+    color: var(--ink);
+    max-width: 62ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ---------- Dossier (grupo) ---------- */
+  .dossier {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 28px 30px 30px;
+    margin-bottom: 22px;
+  }
+  .dossier[data-status="formacao"] {
+    background: transparent;
+    border: 1px dashed var(--line-strong);
+  }
+  .dossier-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 14px;
+    margin-bottom: 6px;
+  }
+  .dossier-head h3 {
+    font-family: "Iowan Old Style", "Sitka Text", Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+    flex: 1 1 auto;
+    min-width: 200px;
+  }
+  .status-chip {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 100px;
+    background: var(--brass-bg);
+    color: var(--brass);
+    white-space: nowrap;
+  }
+  .status-chip[data-tone="muted"] {
+    background: transparent;
+    border: 1px solid var(--line-strong);
+    color: var(--ink-muted);
+  }
+  .dossier-sub {
+    display: block;
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin-bottom: 14px;
+  }
+  .dossier-desc {
+    font-size: 15px;
+    color: var(--ink-muted);
+    margin: 0 0 18px;
+    max-width: 58ch;
+  }
+  .placeholder-note {
+    font-size: 14px;
+    color: var(--ink-muted);
+    font-style: italic;
+    margin: 0;
+  }
+
+  .entries {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .entry {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .entry-main { flex: 1 1 320px; min-width: 0; }
+  .entry-title {
+    font-size: 15.5px;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+  .entry-tag {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-right: 8px;
+  }
+  .entry-desc {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin: 4px 0 0;
+    max-width: 52ch;
+  }
+  .entry-link {
+    flex: 0 0 auto;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-muted);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--line-strong);
+    white-space: nowrap;
+    padding-bottom: 1px;
+  }
+  .entry-link:hover { color: var(--accent); border-color: var(--accent); }
+
+  .doc-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin-top: 10px;
+  }
+  .doc-link {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-muted);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--line-strong);
+    white-space: nowrap;
+    padding-bottom: 1px;
+  }
+  .doc-link:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  footer a { text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+  footer a:hover { color: var(--accent); border-color: var(--accent); }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero, section { animation: none; }
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 0 18px 72px; }
+    .hero { padding: 52px 0 36px; }
+    .dossier { padding: 22px 18px 24px; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="hero">
+    <svg class="seal" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="90" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      <circle cx="100" cy="100" r="76" fill="none" stroke="currentColor" stroke-width="0.7"/>
+      <g stroke="currentColor" stroke-width="1.4">
+        <line x1="184" y1="100" x2="190" y2="100"/>
+        <line x1="172.7" y1="142" x2="177.9" y2="145"/>
+        <line x1="142" y1="172.7" x2="145" y2="177.9"/>
+        <line x1="100" y1="184" x2="100" y2="190"/>
+        <line x1="58" y1="172.7" x2="55" y2="177.9"/>
+        <line x1="27.3" y1="142" x2="22.1" y2="145"/>
+        <line x1="16" y1="100" x2="10" y2="100"/>
+        <line x1="27.3" y1="58" x2="22.1" y2="55"/>
+        <line x1="58" y1="27.3" x2="55" y2="22.1"/>
+        <line x1="100" y1="16" x2="100" y2="10"/>
+        <line x1="142" y1="27.3" x2="145" y2="22.1"/>
+        <line x1="172.7" y1="58" x2="177.9" y2="55"/>
+      </g>
+      <text x="100" y="112" text-anchor="middle" font-size="52" font-weight="600">SC</text>
+      <text x="100" y="138" text-anchor="middle" font-size="9" letter-spacing="3" font-family="ui-sans-serif, Arial, sans-serif">DIREITO</text>
+    </svg>
+    <span class="eyebrow">Portfólio Acadêmico</span>
+    <h1 class="font-display">Sofia Carlini</h1>
+    <p class="role">Direito — PUCPR · <strong>4º período</strong></p>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>Sobre</h2>
+      <p>
+        Reúno aqui os projetos desenvolvidos em ligas e grupos de estudo voltados ao Direito
+        Empresarial, com foco em operações societárias, análise econômica do direito e
+        reestruturação de empresas — espaços onde aplico, na prática, o conteúdo estudado em sala.
+      </p>
+    </section>
+
+    <section class="dossiers">
+      <h2>Ligas &amp; Grupos de Estudo</h2>
+
+      <article class="dossier" data-status="ativo">
+        <div class="dossier-head">
+          <h3 class="font-display">Liga Legal M&amp;A</h3>
+          <span class="status-chip">Ativa</span>
+        </div>
+        <span class="dossier-sub">PUCPR Legal Finance</span>
+        <p class="dossier-desc">
+          Simulações de operações reais de fusões e aquisições, com elaboração de documentos
+          societários e apresentações de valuation e due diligence.
+        </p>
+        <ul class="entries">
+          <li class="entry">
+            <div class="entry-main">
+              <p class="entry-title"><span class="entry-tag">Documentos</span>Project Liverpool — Documentos Finais</p>
+              <p class="entry-desc">Conjunto de documentos e apresentação da etapa final de uma simulação de M&amp;A envolvendo a Oncoclínicas: NDA, MOU, SPA (Contrato de Compra e Venda de Ações), Termo de Fechamento e slides do case.</p>
+              <div class="doc-links">
+                <a class="doc-link" href="https://drive.google.com/open?id=1TOfG4Bw61WyUIgEa_Znys4POYBvsbv-R&usp=drive_copy" target="_blank" rel="noopener">NDA ↗</a>
+                <a class="doc-link" href="https://drive.google.com/open?id=1Ml7twgixsd0xom943kUedmbd5n-zMzsc&usp=drive_copy" target="_blank" rel="noopener">MOU ↗</a>
+                <a class="doc-link" href="https://drive.google.com/open?id=1yH4egn9Ef0YEaX6BXXtVGacb33GovwLa&usp=drive_copy" target="_blank" rel="noopener">SPA ↗</a>
+                <a class="doc-link" href="https://drive.google.com/open?id=1COyKmZFQ1Rmq2lct4I5pqaivAp_l9NMf&usp=drive_copy" target="_blank" rel="noopener">Termo de Fechamento ↗</a>
+                <a class="doc-link" href="https://drive.google.com/open?id=1hfveZ7EPp__GhD7LDoxD2nyLDxilfnDh&usp=drive_copy" target="_blank" rel="noopener">Apresentação ↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <p class="entry-title"><span class="entry-tag">Estudo de caso</span>Estudo de Caso — M&amp;A</p>
+              <p class="entry-desc">Análise independente de uma operação de fusão e aquisição, com foco na estrutura contratual e nos riscos jurídicos da transação.</p>
+            </div>
+            <a class="entry-link" href="https://drive.google.com/open?id=1B1AHoQiPAXLevzQqpVGi217qf1aW0nMn&usp=drive_copy" target="_blank" rel="noopener">Link do Drive ↗</a>
+          </li>
+        </ul>
+      </article>
+
+      <article class="dossier" data-status="ativo">
+        <div class="dossier-head">
+          <h3 class="font-display">GEI</h3>
+          <span class="status-chip">Ativo</span>
+        </div>
+        <span class="dossier-sub">Grupo de Estudos em Insolvência · PUCPR</span>
+        <p class="dossier-desc">
+          Estudos sobre os institutos da recuperação judicial, extrajudicial e falência, à luz da
+          Lei nº 11.101/2005.
+        </p>
+        <ul class="entries">
+          <li class="entry">
+            <div class="entry-main">
+              <p class="entry-title"><span class="entry-tag">Estudo de caso</span>Estudo de Caso — GOL Linhas Aéreas</p>
+              <p class="entry-desc">Análise do processo de recuperação judicial da GOL Linhas Aéreas, aplicando os institutos estudados a um caso real do setor de aviação.</p>
+            </div>
+            <a class="entry-link" href="https://drive.google.com/open?id=1W3ylvZ32t51pBielCge1oB1WtBIp0897&usp=drive_copy" target="_blank" rel="noopener">Link do Drive ↗</a>
+          </li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <span>Atualizado em agosto de 2026</span>
+    <span><a href="mailto:sofia10.carlini@gmail.com">sofia10.carlini@gmail.com</a> · <a href="https://www.linkedin.com/in/sofia-carlini/" target="_blank" rel="noopener">linkedin.com/in/sofia-carlini</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
